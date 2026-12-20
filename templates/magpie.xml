@@ -4,7 +4,7 @@
   <Registry>https://hub.docker.com/r/ayerselectronics/magpie</Registry>
   <Network>host</Network>
   <Privileged>false</Privileged>
-  <Icon>https://ayers.repair/magpie/magpie-mark.png</Icon>
+  <Icon>https://raw.githubusercontent.com/ayers-software-repair/unraid-templates/main/images/shared-magpie-mark-icon.png</Icon>
   <WebUI>http://[IP]:[PORT:24622]/</WebUI>
   <Overview>Self-hosted, cable-TV-first media server: your channels, recordings and library on every screen.</Overview>
   <Support>https://ayers.repair/magpie/support.html</Support>
